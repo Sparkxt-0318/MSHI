@@ -1,13 +1,16 @@
 # MSHI-Atlas: Continental-Scale Soil Microbial Respiration for Asia
 
-Geospatial twin of the published electrochemical MSHI biosensor. Predicts
+Companion to a laboratory soil biosensor study (June 2025 run published,
+https://doi.org/10.63620/MKWJSNR.2025.1042; December 2025 run not yet
+published). Predicts
 soil respiration at 1 km resolution across Asia from environmental
 features, validated cross-continentally on a US held-out subset.
 
 ## Scientific framing
 
-Soil microbial respiration is the biological flux your EAB biosensor
-measures (electron transfer ∝ metabolic activity ∝ substrate oxidation).
+The biosensor records electrode current in soil, which is used as a possible
+proxy for microbial activity. It has not been calibrated against measured
+soil respiration.
 This project predicts the same flux from satellite-derived and gridded
 environmental features at continental scale, then composes a
 **climate-corrected anomaly score** isolating soil-driven variation

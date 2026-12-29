@@ -4,5 +4,9 @@
   "mshi_score": 0.370,
   "classification": "unhealthy",
   "phase": "Phase I",
-  "trial_id": 7
+  "trial_id": 7,
+  "treatment": "autoclaved",
+  "recorded": "2025-06-27",
+  "instrument": "CHI612E",
+  "published": true
 }
