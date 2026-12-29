@@ -4,5 +4,11 @@
   "mshi_score": 0.572,
   "classification": "unhealthy",
   "phase": "Phase II",
-  "trial_id": 4
+  "trial_id": 4,
+  "treatment": "autoclaved",
+  "recorded": "2025-12-31",
+  "instrument": "CHI612E",
+  "published": false,
+  "excluded": true,
+  "exclusion_reason": "Accidental run, excluded from the analysis by the author."
 }

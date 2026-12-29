@@ -4,5 +4,9 @@
   "mshi_score": 0.903,
   "classification": "healthy",
   "phase": "Phase II",
-  "trial_id": 7
+  "trial_id": 7,
+  "treatment": "untreated",
+  "recorded": "2025-12-30",
+  "instrument": "CHI660E",
+  "published": false
 }
